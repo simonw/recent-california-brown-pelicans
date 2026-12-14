@@ -1,5 +1,5 @@
 {
-  "total_results": 1592,
+  "total_results": 1594,
   "page": 1,
   "per_page": 30,
   "results": [
@@ -36,6 +36,40 @@
         ]
       },
       "place_guess": "San Diego County, CA, USA"
+    },
+    {
+      "id": 419882256,
+      "time_observed_at": "2026-12-08T16:08:05-08:00",
+      "observed_time_zone": "America/Los_Angeles",
+      "observation_photos": [
+        {
+          "id": 713385461,
+          "position": 0,
+          "uuid": "3f4144c7-3aad-4a6d-96aa-257db7da44fd",
+          "photo_id": 773891315,
+          "photo": {
+            "id": 773891315,
+            "license_code": "cc-by",
+            "original_dimensions": {
+              "width": 1365,
+              "height": 2048
+            },
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/773891315/square.jpg",
+            "attribution": "(c) Cricket Raspet, some rights reserved (CC BY)",
+            "flags": [],
+            "moderator_actions": [],
+            "hidden": false
+          }
+        }
+      ],
+      "geojson": {
+        "type": "Point",
+        "coordinates": [
+          -122.4854171048,
+          37.5021281422
+        ]
+      },
+      "place_guess": "Pillar Point Harbor, CA, US"
     },
     {
       "id": 419059988,
@@ -909,6 +943,59 @@
       "place_guess": "S Hemlock St, Cannon Beach, OR, US"
     },
     {
+      "id": 416602794,
+      "time_observed_at": "2026-11-22T09:33:00-08:00",
+      "observed_time_zone": "America/Los_Angeles",
+      "observation_photos": [
+        {
+          "id": 707374367,
+          "position": 0,
+          "uuid": "d8c2f1ec-9e10-4f80-a52d-38177bb16fb2",
+          "photo_id": 767259362,
+          "photo": {
+            "id": 767259362,
+            "license_code": "cc-by-nc",
+            "original_dimensions": {
+              "width": 2048,
+              "height": 1536
+            },
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/767259362/square.jpg",
+            "attribution": "(c) raincctv, some rights reserved (CC BY-NC)",
+            "flags": [],
+            "moderator_actions": [],
+            "hidden": false
+          }
+        },
+        {
+          "id": 707374369,
+          "position": 1,
+          "uuid": "fa5d97b9-a955-44f9-baf2-9bb3c3a2c00c",
+          "photo_id": 767259378,
+          "photo": {
+            "id": 767259378,
+            "license_code": "cc-by-nc",
+            "original_dimensions": {
+              "width": 2048,
+              "height": 1536
+            },
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/767259378/square.jpg",
+            "attribution": "(c) raincctv, some rights reserved (CC BY-NC)",
+            "flags": [],
+            "moderator_actions": [],
+            "hidden": false
+          }
+        }
+      ],
+      "geojson": {
+        "type": "Point",
+        "coordinates": [
+          -122.4824278385,
+          37.5013359069
+        ]
+      },
+      "place_guess": "San Mateo County, CA, USA"
+    },
+    {
       "id": 416259479,
       "time_observed_at": "2026-11-21T14:49:00-08:00",
       "observed_time_zone": "America/Los_Angeles",
@@ -1562,112 +1649,6 @@
         ]
       },
       "place_guess": "Mendocino, headlands"
-    },
-    {
-      "id": 414371514,
-      "time_observed_at": "2026-11-09T14:24:02-06:00",
-      "observed_time_zone": "America/Mexico_City",
-      "observation_photos": [
-        {
-          "id": 703351878,
-          "position": 0,
-          "uuid": "9a10875b-b8bb-4d75-a541-48def6122735",
-          "photo_id": 762810814,
-          "photo": {
-            "id": 762810814,
-            "license_code": "cc-by-nc",
-            "original_dimensions": {
-              "width": 1536,
-              "height": 2048
-            },
-            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/762810814/square.jpg",
-            "attribution": "(c) Melissa Palafox Barbosa, some rights reserved (CC BY-NC)",
-            "flags": [],
-            "moderator_actions": [],
-            "hidden": false
-          }
-        },
-        {
-          "id": 703351891,
-          "position": 1,
-          "uuid": "fb8abfcf-ac45-4693-b66c-b4b1c142df38",
-          "photo_id": 762810834,
-          "photo": {
-            "id": 762810834,
-            "license_code": "cc-by-nc",
-            "original_dimensions": {
-              "width": 1536,
-              "height": 2048
-            },
-            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/762810834/square.jpg",
-            "attribution": "(c) Melissa Palafox Barbosa, some rights reserved (CC BY-NC)",
-            "flags": [],
-            "moderator_actions": [],
-            "hidden": false
-          }
-        }
-      ],
-      "geojson": {
-        "type": "Point",
-        "coordinates": [
-          -105.2408836037,
-          20.6431157467
-        ]
-      },
-      "place_guess": "Las Glorias, 48333 Puerto Vallarta, Jal., México"
-    },
-    {
-      "id": 413864977,
-      "time_observed_at": "2026-11-08T15:02:59-08:00",
-      "observed_time_zone": "America/Los_Angeles",
-      "observation_photos": [
-        {
-          "id": 702422258,
-          "position": 0,
-          "uuid": "7f52df4e-d765-4a69-b33d-8b461f5688dc",
-          "photo_id": 761782526,
-          "photo": {
-            "id": 761782526,
-            "license_code": null,
-            "original_dimensions": {
-              "width": 2048,
-              "height": 1536
-            },
-            "url": "https://static.inaturalist.org/photos/761782526/square.jpg",
-            "attribution": "(c) Sophia Macias, all rights reserved",
-            "flags": [],
-            "moderator_actions": [],
-            "hidden": false
-          }
-        },
-        {
-          "id": 702422351,
-          "position": 1,
-          "uuid": "bc796c57-7930-4f3a-b363-bddc1561a607",
-          "photo_id": 761782597,
-          "photo": {
-            "id": 761782597,
-            "license_code": null,
-            "original_dimensions": {
-              "width": 2048,
-              "height": 1536
-            },
-            "url": "https://static.inaturalist.org/photos/761782597/square.jpg",
-            "attribution": "(c) Sophia Macias, all rights reserved",
-            "flags": [],
-            "moderator_actions": [],
-            "hidden": false
-          }
-        }
-      ],
-      "geojson": {
-        "type": "Point",
-        "coordinates": [
-          -117.3864350073,
-          33.1931474843
-        ]
-      },
-      "place_guess": "Oceanside Pier, CA, US"
     }
   ]
 }
