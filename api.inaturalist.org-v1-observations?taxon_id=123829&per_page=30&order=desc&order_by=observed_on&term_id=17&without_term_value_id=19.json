@@ -1248,7 +1248,7 @@
               "height": 1536
             },
             "url": "https://static.inaturalist.org/photos/771362537/square.jpg",
-            "attribution": "(c) reidjenkins, all rights reserved",
+            "attribution": "(c) reid_jenkins, all rights reserved",
             "flags": [],
             "moderator_actions": [],
             "hidden": false
@@ -1267,7 +1267,7 @@
               "height": 1536
             },
             "url": "https://static.inaturalist.org/photos/771362563/square.jpg",
-            "attribution": "(c) reidjenkins, all rights reserved",
+            "attribution": "(c) reid_jenkins, all rights reserved",
             "flags": [],
             "moderator_actions": [],
             "hidden": false
@@ -1275,11 +1275,11 @@
         }
       ],
       "geojson": {
-        "type": "Point",
         "coordinates": [
           -121.9013570021,
           36.6186394518
-        ]
+        ],
+        "type": "Point"
       },
       "place_guess": "Monterey Bay, Monterey, CA, US"
     },
@@ -1301,7 +1301,7 @@
               "height": 1536
             },
             "url": "https://static.inaturalist.org/photos/771365194/square.jpg",
-            "attribution": "(c) reidjenkins, all rights reserved",
+            "attribution": "(c) reid_jenkins, all rights reserved",
             "flags": [],
             "moderator_actions": [],
             "hidden": false
@@ -1309,11 +1309,11 @@
         }
       ],
       "geojson": {
-        "type": "Point",
         "coordinates": [
           -121.9014305401,
           36.6189191611
-        ]
+        ],
+        "type": "Point"
       },
       "place_guess": "Monterey Bay, Monterey, CA, US"
     },
