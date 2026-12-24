@@ -1,5 +1,5 @@
 {
-  "total_results": 1675,
+  "total_results": 1677,
   "page": 1,
   "per_page": 30,
   "results": [
@@ -55,6 +55,40 @@
         ]
       },
       "place_guess": "Bodega Bay, CA, USA"
+    },
+    {
+      "id": 421525354,
+      "time_observed_at": "2026-12-22T13:42:00-06:00",
+      "observed_time_zone": "America/Mexico_City",
+      "observation_photos": [
+        {
+          "id": 716420113,
+          "position": 0,
+          "uuid": "24295b67-a5df-48e1-9f00-f3a8612befaf",
+          "photo_id": 777237728,
+          "photo": {
+            "id": 777237728,
+            "license_code": null,
+            "original_dimensions": {
+              "width": 2048,
+              "height": 1536
+            },
+            "url": "https://static.inaturalist.org/photos/777237728/square.jpg",
+            "attribution": "(c) Héctor Alejandro Hernández Castellanos, all rights reserved",
+            "flags": [],
+            "moderator_actions": [],
+            "hidden": false
+          }
+        }
+      ],
+      "geojson": {
+        "type": "Point",
+        "coordinates": [
+          -105.2457641842,
+          20.659763464
+        ]
+      },
+      "place_guess": "Puerto Vallarta, Jal., México"
     },
     {
       "id": 421274303,
@@ -142,6 +176,78 @@
         ]
       },
       "place_guess": "Tijuana Slough National Wildlife Refuge, Imperial Beach, CA, US"
+    },
+    {
+      "id": 420951476,
+      "time_observed_at": "2026-12-19T12:46:30-08:00",
+      "observed_time_zone": "America/Los_Angeles",
+      "observation_photos": [
+        {
+          "id": 715339091,
+          "position": 0,
+          "uuid": "d9f1cb18-5831-4c10-bf31-a3baac97f932",
+          "photo_id": 776055168,
+          "photo": {
+            "id": 776055168,
+            "license_code": null,
+            "original_dimensions": {
+              "width": 1536,
+              "height": 2048
+            },
+            "url": "https://static.inaturalist.org/photos/776055168/square.jpg",
+            "attribution": "(c) Grace Johnson, all rights reserved",
+            "flags": [],
+            "moderator_actions": [],
+            "hidden": false
+          }
+        },
+        {
+          "id": 715339121,
+          "position": 1,
+          "uuid": "828b04bf-6fc6-40e2-bb56-b7f48d9f0180",
+          "photo_id": 776055184,
+          "photo": {
+            "id": 776055184,
+            "license_code": null,
+            "original_dimensions": {
+              "width": 1536,
+              "height": 2048
+            },
+            "url": "https://static.inaturalist.org/photos/776055184/square.jpg",
+            "attribution": "(c) Grace Johnson, all rights reserved",
+            "flags": [],
+            "moderator_actions": [],
+            "hidden": false
+          }
+        },
+        {
+          "id": 715339183,
+          "position": 2,
+          "uuid": "6c1f0e38-c747-484f-b194-66053e81eb4d",
+          "photo_id": 776055210,
+          "photo": {
+            "id": 776055210,
+            "license_code": null,
+            "original_dimensions": {
+              "width": 1536,
+              "height": 2048
+            },
+            "url": "https://static.inaturalist.org/photos/776055210/square.jpg",
+            "attribution": "(c) Grace Johnson, all rights reserved",
+            "flags": [],
+            "moderator_actions": [],
+            "hidden": false
+          }
+        }
+      ],
+      "geojson": {
+        "type": "Point",
+        "coordinates": [
+          -122.2962878,
+          47.9507232997
+        ]
+      },
+      "place_guess": "Mukilteo Station Bay 2, Mukilteo, WA 98275, USA"
     },
     {
       "id": 420970365,
@@ -1676,93 +1782,6 @@
         ]
       },
       "place_guess": "Fernan Lake Village, ID 83814, USA"
-    },
-    {
-      "id": 417556953,
-      "time_observed_at": "2026-11-28T14:46:00-08:00",
-      "observed_time_zone": "America/Los_Angeles",
-      "observation_photos": [
-        {
-          "id": 709115509,
-          "position": 0,
-          "uuid": "c6479acf-197c-4c1b-a466-88b55cf9508b",
-          "photo_id": 769181933,
-          "photo": {
-            "id": 769181933,
-            "license_code": null,
-            "original_dimensions": {
-              "width": 2048,
-              "height": 1365
-            },
-            "url": "https://static.inaturalist.org/photos/769181933/square.jpg",
-            "attribution": "(c) Nicholas Veal, all rights reserved",
-            "flags": [],
-            "moderator_actions": [],
-            "hidden": false
-          }
-        }
-      ],
-      "geojson": {
-        "type": "Point",
-        "coordinates": [
-          -122.4819097253,
-          37.5020266968
-        ]
-      },
-      "place_guess": "San Mateo County, CA, USA"
-    },
-    {
-      "id": 417572460,
-      "time_observed_at": "2026-11-28T13:11:00-08:00",
-      "observed_time_zone": "America/Los_Angeles",
-      "observation_photos": [
-        {
-          "id": 709144354,
-          "position": 0,
-          "uuid": "9b60e43a-6dc1-4809-82a6-67454be63346",
-          "photo_id": 769199112,
-          "photo": {
-            "id": 769199112,
-            "license_code": "cc-by-nc",
-            "original_dimensions": {
-              "width": 2048,
-              "height": 1536
-            },
-            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/769199112/square.jpg",
-            "attribution": "(c) Eric Johnson, some rights reserved (CC BY-NC)",
-            "flags": [],
-            "moderator_actions": [],
-            "hidden": false
-          }
-        },
-        {
-          "id": 709144355,
-          "position": 1,
-          "uuid": "5284b09b-371d-4dfe-897f-38e3952ec53e",
-          "photo_id": 769198848,
-          "photo": {
-            "id": 769198848,
-            "license_code": "cc-by-nc",
-            "original_dimensions": {
-              "width": 2048,
-              "height": 1536
-            },
-            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/769198848/square.jpg",
-            "attribution": "(c) Eric Johnson, some rights reserved (CC BY-NC)",
-            "flags": [],
-            "moderator_actions": [],
-            "hidden": false
-          }
-        }
-      ],
-      "geojson": {
-        "type": "Point",
-        "coordinates": [
-          -118.0525582593,
-          33.7037277651
-        ]
-      },
-      "place_guess": "Wintersburg Channel, Bolsa Chica Ecological Reserve, Orange County, CA, USA"
     }
   ]
 }
