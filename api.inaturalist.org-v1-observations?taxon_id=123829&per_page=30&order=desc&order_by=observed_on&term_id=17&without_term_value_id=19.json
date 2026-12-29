@@ -1,8 +1,42 @@
 {
-  "total_results": 1690,
+  "total_results": 1691,
   "page": 1,
   "per_page": 30,
   "results": [
+    {
+      "id": 422315954,
+      "time_observed_at": "2026-12-28T07:22:53-08:00",
+      "observed_time_zone": "America/Tijuana",
+      "observation_photos": [
+        {
+          "id": 717895234,
+          "position": 0,
+          "uuid": "e16bb2ec-ea6a-440f-b133-e88895f4545b",
+          "photo_id": 778866817,
+          "photo": {
+            "id": 778866817,
+            "license_code": null,
+            "original_dimensions": {
+              "width": 2048,
+              "height": 1152
+            },
+            "url": "https://static.inaturalist.org/photos/778866817/square.jpg",
+            "attribution": "(c) evabidegain, all rights reserved",
+            "flags": [],
+            "moderator_actions": [],
+            "hidden": false
+          }
+        }
+      ],
+      "geojson": {
+        "type": "Point",
+        "coordinates": [
+          -116.6625791788,
+          31.8616774672
+        ]
+      },
+      "place_guess": "México"
+    },
     {
       "id": 421873117,
       "time_observed_at": "2026-12-25T15:59:25-08:00",
@@ -1558,40 +1592,6 @@
         ]
       },
       "place_guess": "Pillar Point Harbor, CA, US"
-    },
-    {
-      "id": 419059988,
-      "time_observed_at": "2026-12-06T13:32:00-08:00",
-      "observed_time_zone": "America/Los_Angeles",
-      "observation_photos": [
-        {
-          "id": 711862396,
-          "position": 0,
-          "uuid": "ad3af1d0-e327-4f76-b10a-44bdcc193109",
-          "photo_id": 772203969,
-          "photo": {
-            "id": 772203969,
-            "license_code": "cc-by-nc",
-            "original_dimensions": {
-              "width": 2000,
-              "height": 1500
-            },
-            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/772203969/square.jpg",
-            "attribution": "(c) Alicia Di Rado, some rights reserved (CC BY-NC)",
-            "flags": [],
-            "moderator_actions": [],
-            "hidden": false
-          }
-        }
-      ],
-      "geojson": {
-        "type": "Point",
-        "coordinates": [
-          -118.4530333319,
-          33.9629554282
-        ]
-      },
-      "place_guess": "Playa Del Rey, Los Angeles, CA, USA"
     }
   ]
 }
