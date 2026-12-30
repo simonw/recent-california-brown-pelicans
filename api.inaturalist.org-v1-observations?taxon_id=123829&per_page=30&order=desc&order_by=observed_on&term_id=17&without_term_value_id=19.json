@@ -1,5 +1,5 @@
 {
-  "total_results": 1703,
+  "total_results": 1706,
   "page": 1,
   "per_page": 30,
   "results": [
@@ -108,40 +108,6 @@
         ]
       },
       "place_guess": "Mason County, US-WA, US"
-    },
-    {
-      "id": 422315954,
-      "time_observed_at": "2026-12-28T07:22:53-08:00",
-      "observed_time_zone": "America/Tijuana",
-      "observation_photos": [
-        {
-          "id": 717895234,
-          "position": 0,
-          "uuid": "e16bb2ec-ea6a-440f-b133-e88895f4545b",
-          "photo_id": 778866817,
-          "photo": {
-            "id": 778866817,
-            "license_code": null,
-            "original_dimensions": {
-              "width": 2048,
-              "height": 1152
-            },
-            "url": "https://static.inaturalist.org/photos/778866817/square.jpg",
-            "attribution": "(c) evabidegain, all rights reserved",
-            "flags": [],
-            "moderator_actions": [],
-            "hidden": false
-          }
-        }
-      ],
-      "geojson": {
-        "type": "Point",
-        "coordinates": [
-          -116.6625791788,
-          31.8616774672
-        ]
-      },
-      "place_guess": "México"
     },
     {
       "id": 422174209,
@@ -269,6 +235,40 @@
       "place_guess": "Coastal San Pedro, Los Angeles, CA, USA"
     },
     {
+      "id": 422232869,
+      "time_observed_at": "2026-12-26T13:17:20-08:00",
+      "observed_time_zone": "America/Tijuana",
+      "observation_photos": [
+        {
+          "id": 717742201,
+          "position": 0,
+          "uuid": "fb0f0ba5-66f1-4e05-97d9-61f146dc7411",
+          "photo_id": 778697399,
+          "photo": {
+            "id": 778697399,
+            "license_code": "cc-by-nc",
+            "original_dimensions": {
+              "width": 2048,
+              "height": 1366
+            },
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/778697399/square.jpg",
+            "attribution": "(c) billygigoza, some rights reserved (CC BY-NC)",
+            "flags": [],
+            "moderator_actions": [],
+            "hidden": false
+          }
+        }
+      ],
+      "geojson": {
+        "type": "Point",
+        "coordinates": [
+          -116.7879398753,
+          31.8043135233
+        ]
+      },
+      "place_guess": "MX"
+    },
+    {
       "id": 422233482,
       "time_observed_at": "2026-12-26T13:10:35-08:00",
       "observed_time_zone": "America/Tijuana",
@@ -301,6 +301,40 @@
         ]
       },
       "place_guess": "Ensenada, B.C., MX"
+    },
+    {
+      "id": 422233797,
+      "time_observed_at": "2026-12-26T13:09:53-08:00",
+      "observed_time_zone": "America/Tijuana",
+      "observation_photos": [
+        {
+          "id": 717743788,
+          "position": 0,
+          "uuid": "f2cd2fa4-85e9-436b-b1dd-03f2ab0090b8",
+          "photo_id": 778699026,
+          "photo": {
+            "id": 778699026,
+            "license_code": "cc-by-nc",
+            "original_dimensions": {
+              "width": 2048,
+              "height": 1365
+            },
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/778699026/square.jpg",
+            "attribution": "(c) billygigoza, some rights reserved (CC BY-NC)",
+            "flags": [],
+            "moderator_actions": [],
+            "hidden": false
+          }
+        }
+      ],
+      "geojson": {
+        "type": "Point",
+        "coordinates": [
+          -116.7879051876,
+          31.804630005
+        ]
+      },
+      "place_guess": "MX"
     },
     {
       "id": 421873117,
@@ -630,6 +664,40 @@
         ]
       },
       "place_guess": "Bodega Bay, CA, USA"
+    },
+    {
+      "id": 422354414,
+      "time_observed_at": "2026-12-22T13:37:00-07:00",
+      "observed_time_zone": "America/Mazatlan",
+      "observation_photos": [
+        {
+          "id": 717966890,
+          "position": 0,
+          "uuid": "eef30063-8056-46cd-b53b-1e3dc68f76b8",
+          "photo_id": 778941367,
+          "photo": {
+            "id": 778941367,
+            "license_code": "cc-by-nc",
+            "original_dimensions": {
+              "width": 1444,
+              "height": 2048
+            },
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/778941367/square.jpg",
+            "attribution": "(c) Jefferson Ashby, some rights reserved (CC BY-NC)",
+            "flags": [],
+            "moderator_actions": [],
+            "hidden": false
+          }
+        }
+      ],
+      "geojson": {
+        "type": "Point",
+        "coordinates": [
+          -110.309145598,
+          24.1702471143
+        ]
+      },
+      "place_guess": "Esterito, 23020 La Paz, B.C.S., Mexico"
     },
     {
       "id": 421525354,
@@ -1220,207 +1288,6 @@
         ]
       },
       "place_guess": "Camino Del Mar & 4th St, Del Mar, CA 92014, USA"
-    },
-    {
-      "id": 420427870,
-      "time_observed_at": "2026-12-15T13:39:39-08:00",
-      "observed_time_zone": "America/Los_Angeles",
-      "observation_photos": [
-        {
-          "id": 714378720,
-          "position": 0,
-          "uuid": "97e76530-a4a9-40bb-ad90-0f8b6bb35734",
-          "photo_id": 774989558,
-          "photo": {
-            "id": 774989558,
-            "license_code": "cc-by-nc",
-            "original_dimensions": {
-              "width": 2048,
-              "height": 1536
-            },
-            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/774989558/square.jpg",
-            "attribution": "(c) rsmb, some rights reserved (CC BY-NC)",
-            "flags": [],
-            "moderator_actions": [],
-            "hidden": false
-          }
-        },
-        {
-          "id": 714378757,
-          "position": 1,
-          "uuid": "71b277ae-d735-4bdb-9180-5a957db64355",
-          "photo_id": 774989629,
-          "photo": {
-            "id": 774989629,
-            "license_code": "cc-by-nc",
-            "original_dimensions": {
-              "width": 2048,
-              "height": 1536
-            },
-            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/774989629/square.jpg",
-            "attribution": "(c) rsmb, some rights reserved (CC BY-NC)",
-            "flags": [],
-            "moderator_actions": [],
-            "hidden": false
-          }
-        },
-        {
-          "id": 714378799,
-          "position": 2,
-          "uuid": "b5cbeb41-c819-46c0-bb50-48846d0f25a3",
-          "photo_id": 774989711,
-          "photo": {
-            "id": 774989711,
-            "license_code": "cc-by-nc",
-            "original_dimensions": {
-              "width": 2048,
-              "height": 1536
-            },
-            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/774989711/square.jpg",
-            "attribution": "(c) rsmb, some rights reserved (CC BY-NC)",
-            "flags": [],
-            "moderator_actions": [],
-            "hidden": false
-          }
-        },
-        {
-          "id": 714378869,
-          "position": 3,
-          "uuid": "eb315df6-ecbd-4cb4-84c5-bd3abc1d4a38",
-          "photo_id": 774989727,
-          "photo": {
-            "id": 774989727,
-            "license_code": "cc-by-nc",
-            "original_dimensions": {
-              "width": 2048,
-              "height": 1536
-            },
-            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/774989727/square.jpg",
-            "attribution": "(c) rsmb, some rights reserved (CC BY-NC)",
-            "flags": [],
-            "moderator_actions": [],
-            "hidden": false
-          }
-        },
-        {
-          "id": 714378876,
-          "position": 4,
-          "uuid": "11ccf78f-60a7-456e-9602-c51c0c2db04b",
-          "photo_id": 774989733,
-          "photo": {
-            "id": 774989733,
-            "license_code": "cc-by-nc",
-            "original_dimensions": {
-              "width": 2048,
-              "height": 1536
-            },
-            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/774989733/square.jpg",
-            "attribution": "(c) rsmb, some rights reserved (CC BY-NC)",
-            "flags": [],
-            "moderator_actions": [],
-            "hidden": false
-          }
-        }
-      ],
-      "geojson": {
-        "type": "Point",
-        "coordinates": [
-          -117.2604802997,
-          32.9334695
-        ]
-      },
-      "place_guess": "N Torrey Pines Rd & Torrey Pines State Beach, San Diego, CA 92121, USA"
-    },
-    {
-      "id": 420361013,
-      "time_observed_at": "2026-12-15T11:50:40-08:00",
-      "observed_time_zone": "America/Los_Angeles",
-      "observation_photos": [
-        {
-          "id": 714279011,
-          "position": 0,
-          "uuid": "3b3dce08-f867-4956-9116-7869dfa41870",
-          "photo_id": 774878828,
-          "photo": {
-            "id": 774878828,
-            "license_code": "cc-by-nc",
-            "original_dimensions": {
-              "width": 2048,
-              "height": 1537
-            },
-            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/774878828/square.jpg",
-            "attribution": "(c) Nathan Strain, some rights reserved (CC BY-NC)",
-            "flags": [],
-            "moderator_actions": [],
-            "hidden": false
-          }
-        },
-        {
-          "id": 714279028,
-          "position": 1,
-          "uuid": "91b6b233-e30e-451d-baeb-26fb60b5a1f2",
-          "photo_id": 774878869,
-          "photo": {
-            "id": 774878869,
-            "license_code": "cc-by-nc",
-            "original_dimensions": {
-              "width": 2048,
-              "height": 1537
-            },
-            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/774878869/square.jpg",
-            "attribution": "(c) Nathan Strain, some rights reserved (CC BY-NC)",
-            "flags": [],
-            "moderator_actions": [],
-            "hidden": false
-          }
-        },
-        {
-          "id": 714281320,
-          "position": 2,
-          "uuid": "ee0746e7-74d9-417e-99b9-e758a0a1e0cf",
-          "photo_id": 774881531,
-          "photo": {
-            "id": 774881531,
-            "license_code": "cc-by-nc",
-            "original_dimensions": {
-              "width": 2048,
-              "height": 1537
-            },
-            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/774881531/square.jpg",
-            "attribution": "(c) Nathan Strain, some rights reserved (CC BY-NC)",
-            "flags": [],
-            "moderator_actions": [],
-            "hidden": false
-          }
-        },
-        {
-          "id": 714281339,
-          "position": 3,
-          "uuid": "96298c14-7371-404a-b770-e182646380e8",
-          "photo_id": 774881572,
-          "photo": {
-            "id": 774881572,
-            "license_code": "cc-by-nc",
-            "original_dimensions": {
-              "width": 2048,
-              "height": 1537
-            },
-            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/774881572/square.jpg",
-            "attribution": "(c) Nathan Strain, some rights reserved (CC BY-NC)",
-            "flags": [],
-            "moderator_actions": [],
-            "hidden": false
-          }
-        }
-      ],
-      "geojson": {
-        "type": "Point",
-        "coordinates": [
-          -117.2604833333,
-          32.9424277778
-        ]
-      },
-      "place_guess": "Del Mar, CA 92014, USA"
     }
   ]
 }
