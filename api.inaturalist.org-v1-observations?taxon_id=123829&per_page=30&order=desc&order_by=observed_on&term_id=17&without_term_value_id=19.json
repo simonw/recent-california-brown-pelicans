@@ -1,5 +1,5 @@
 {
-  "total_results": 1709,
+  "total_results": 1710,
   "page": 1,
   "per_page": 30,
   "results": [
@@ -55,6 +55,40 @@
         ]
       },
       "place_guess": "Avenida Colorines, Chacalilla, Nay., MX"
+    },
+    {
+      "id": 423033310,
+      "time_observed_at": null,
+      "observed_time_zone": "America/Los_Angeles",
+      "observation_photos": [
+        {
+          "id": 719189941,
+          "position": 0,
+          "uuid": "aafbfa55-c7fe-4e6a-85ed-01853298ba41",
+          "photo_id": 780286573,
+          "photo": {
+            "id": 780286573,
+            "license_code": "cc-by-nc",
+            "original_dimensions": {
+              "width": 1536,
+              "height": 2048
+            },
+            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/780286573/square.jpg",
+            "attribution": "(c) redPandaGod1 hixson, some rights reserved (CC BY-NC)",
+            "flags": [],
+            "moderator_actions": [],
+            "hidden": false
+          }
+        }
+      ],
+      "geojson": {
+        "type": "Point",
+        "coordinates": [
+          -117.2283546254,
+          32.7124503838
+        ]
+      },
+      "place_guess": "La Playa, San Diego, CA, USA"
     },
     {
       "id": 422520779,
@@ -1346,40 +1380,6 @@
         "coordinates": [
           -105.3772141037,
           20.7494159582
-        ]
-      },
-      "place_guess": "MX"
-    },
-    {
-      "id": 421362617,
-      "time_observed_at": "2026-12-17T09:58:58-06:00",
-      "observed_time_zone": "America/Bahia_Banderas",
-      "observation_photos": [
-        {
-          "id": 716115508,
-          "position": 0,
-          "uuid": "6cbe7ae6-a5ca-4fa7-975d-a4fefdef9802",
-          "photo_id": 776913668,
-          "photo": {
-            "id": 776913668,
-            "license_code": "cc-by-nc",
-            "original_dimensions": {
-              "width": 1116,
-              "height": 744
-            },
-            "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/776913668/square.jpg",
-            "attribution": "(c) Melissa Nájera, some rights reserved (CC BY-NC)",
-            "flags": [],
-            "moderator_actions": [],
-            "hidden": false
-          }
-        }
-      ],
-      "geojson": {
-        "type": "Point",
-        "coordinates": [
-          -105.377194903,
-          20.7492939855
         ]
       },
       "place_guess": "MX"
